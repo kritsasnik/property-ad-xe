@@ -2,6 +2,11 @@
 
 A property classified ads application.
 
+## Requirements
+
+- Node.js >= 20.19.0 or >= 22.12.0
+- npm >= 10
+
 ## Project Structure
 
 ```
@@ -40,12 +45,17 @@ Runs on: `http://localhost:5173`
 | `npm run preview` | Preview build |
 | `npm run lint` | Run ESLint |
 
-## Tech
+## Tech & Versions
 
-- React 19 + TypeScript
-- Tailwind CSS
-- React Hook Form + Zod (validation)
-- Lodash debounce (autocomplete)
+| Package | Version |
+
+| React | 19.2.0 
+| TypeScript | 5.9.3 
+| Vite | 7.2.4 
+| Tailwind CSS | 4.1.18 
+| React Hook Form | 5.2.2 
+| Zod | 4.3.6 
+| Lodash debounce | 4.0.8 
 
 ---
 
@@ -63,7 +73,9 @@ npm install
 ## Run
 
 ```bash
-node index.js
+node index.js       # Run server
+npm start           # Same as above
+npm run dev         # Auto-restart on file changes
 ```
 
 Runs on: `http://localhost:3001`
